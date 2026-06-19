@@ -1,0 +1,121 @@
+ShipmentID,Order Date,Scheduled Delivery Date,Actual Delivery Date,Shipment Mode,Product Category,Unit Price,Quantity,Freight Cost (USD),Destination Country,Vendor,Variance Days,Delivery Status,Total Product Value,Logistics Cost %
+SHP-1001,2025-02-10,2025-03-05,2025-03-03,Truck,Malarial Bednets,4.5,5000,4379.45,Kenya,DHL Global Forwarding,-2.0,On-Time,22500.0,0.1946
+SHP-1002,2025-01-06,2025-02-13,2025-03-03,Air,Antiretroviral,12.5,2500,5273.1,Ghana,DHL Global Forwarding,18.0,Delayed,31250.0,0.1687
+SHP-1003,2025-01-02,2025-02-08,2025-02-11,Truck,Condoms,0.05,12000,209.62,South Africa,SCMS Prime,3.0,Delayed,600.0,0.3494
+SHP-1004,2025-02-18,2025-03-01,2025-03-19,Ocean,Malarial Bednets,4.5,8000,6519.45,Kenya,SCMS Prime,18.0,Delayed,36000.0,0.1811
+SHP-1005,2025-01-25,2025-02-17,2025-03-01,Air,Malarial Bednets,4.5,25000,22826.72,Ethiopia,Kuehne+Nagel,12.0,Delayed,112500.0,0.2029
+SHP-1006,2025-02-04,2025-02-27,2025-03-17,Truck,Antiretroviral,12.5,25000,117357.56,Ghana,Global Diagnostics,18.0,Delayed,312500.0,0.3755
+SHP-1007,2025-02-06,2025-03-04,2025-03-04,Ocean,Antiretroviral,12.5,50000,122237.28,Kenya,Axios Logistics,0.0,On-Time,625000.0,0.1956
+SHP-1008,2025-02-25,2025-03-07,2025-03-25,Ocean,Malarial Bednets,4.5,12000,14965.39,Nigeria,Global Diagnostics,18.0,Delayed,54000.0,0.2771
+SHP-1009,2025-01-23,2025-02-18,2025-02-23,Truck,Antiretroviral,12.5,25000,155810.06,Ethiopia,Axios Logistics,5.0,Delayed,312500.0,0.4986
+SHP-1010,2025-01-11,2025-02-14,2025-03-04,Air,Malarial Bednets,5.0,50000,71908.1,Ethiopia,Global Diagnostics,18.0,Delayed,250000.0,0.2876
+SHP-1011,2025-02-23,2025-04-08,2025-04-06,Ocean,HIV Test Kits,2.1,2500,1632.8,South Africa,SCMS Prime,-2.0,On-Time,5250.0,0.311
+SHP-1012,2025-01-14,2025-01-28,2025-02-09,Truck,HIV Test Kits,2.1,50000,47220.94,Uganda,Axios Logistics,12.0,Delayed,105000.0,0.4497
+SHP-1013,2025-01-17,2025-02-10,2025-02-13,Truck,Condoms,0.05,25000,253.19,Uganda,DHL Global Forwarding,3.0,Delayed,1250.0,0.2026
+SHP-1014,2025-01-26,2025-02-26,2025-03-01,Air,HIV Test Kits,2.1,25000,13056.92,Kenya,Axios Logistics,3.0,Delayed,52500.0,0.2487
+SHP-1015,2025-02-10,2025-03-07,,Truck,Condoms,0.05,2500,51.06,Uganda,DHL Global Forwarding,,In-Transit,125.0,0.4085
+SHP-1016,2025-01-17,2025-01-31,2025-01-29,Ocean,Antiretroviral,12.5,50000,204348.56,Ethiopia,Global Diagnostics,-2.0,On-Time,625000.0,0.327
+SHP-1017,2025-01-08,2025-02-06,2025-02-24,Truck,HIV Test Kits,2.1,12000,3796.36,Ethiopia,Global Diagnostics,18.0,Delayed,25200.0,0.1506
+SHP-1018,2025-02-02,2025-03-18,2025-03-19,Ocean,Condoms,0.05,2500,72.92,Ethiopia,DHL Global Forwarding,1.0,Delayed,125.0,0.5834
+SHP-1019,2025-02-08,2025-03-06,2025-03-07,Truck,Malarial Bednets,4.5,5000,5802.21,Kenya,DHL Global Forwarding,1.0,Delayed,22500.0,0.2579
+SHP-1020,2025-01-21,2025-02-03,2025-02-01,Air,Antiretroviral,12.97,8000,20533.11,Ghana,SCMS Prime,-2.0,On-Time,103760.0,0.1979
+SHP-1021,2025-01-06,2025-02-18,2025-02-17,Air,Antiretroviral,12.5,25000,170531.37,Ethiopia,Kuehne+Nagel,-1.0,On-Time,312500.0,0.5457
+SHP-1022,2025-02-03,2025-04-08,2025-04-09,Ocean,Malarial Bednets,4.5,25000,36504.74,Nigeria,DHL Global Forwarding,1.0,Delayed,112500.0,0.3245
+SHP-1023,2025-02-18,2025-04-02,2025-04-05,Truck,Malarial Bednets,4.5,12000,20684.14,South Africa,Kuehne+Nagel,3.0,Delayed,54000.0,0.383
+SHP-1024,2025-02-27,2025-03-13,2025-03-12,Ocean,Antiretroviral,12.5,5000,21930.69,Kenya,DHL Global Forwarding,-1.0,On-Time,62500.0,0.3509
+SHP-1025,2025-02-05,2025-03-04,2025-03-07,Air,Antiretroviral,12.5,2500,9111.51,Nigeria,SCMS Prime,3.0,Delayed,31250.0,0.2916
+SHP-1026,2025-02-27,2025-03-20,2025-04-01,Truck,Antiretroviral,12.5,25000,61750.29,Uganda,Axios Logistics,12.0,Delayed,312500.0,0.1976
+SHP-1027,2025-02-04,2025-02-28,2025-02-27,Air,HIV Test Kits,2.1,12000,14129.61,Kenya,SCMS Prime,-1.0,On-Time,25200.0,0.5607
+SHP-1028,2025-02-12,2025-02-25,2025-03-09,Truck,ACT Artemether,3.8,12000,11099.26,Kenya,SCMS Prime,12.0,Delayed,45600.0,0.2434
+SHP-1029,2025-01-04,2025-02-05,2025-02-17,Truck,Antiretroviral,12.5,5000,11769.88,Uganda,Axios Logistics,12.0,Delayed,62500.0,0.1883
+SHP-1030,2025-01-28,2025-02-22,2025-02-27,Truck,ACT Artemether,4.0,2500,4295.27,Kenya,SCMS Prime,5.0,Delayed,10000.0,0.4295
+SHP-1031,2025-02-11,2025-03-20,2025-03-18,Ocean,Antiretroviral,12.5,5000,11453.89,Uganda,Axios Logistics,-2.0,On-Time,62500.0,0.1833
+SHP-1032,2025-02-25,2025-03-10,2025-03-08,Ocean,HIV Test Kits,2.1,12000,3790.86,South Africa,Kuehne+Nagel,-2.0,On-Time,25200.0,0.1504
+SHP-1033,2025-01-19,2025-02-21,2025-02-20,Air,HIV Test Kits,2.1,5000,3956.56,Ghana,DHL Global Forwarding,-1.0,On-Time,10500.0,0.3768
+SHP-1034,2025-01-04,2025-02-16,2025-02-28,Truck,Antiretroviral,12.5,2500,8338.61,Ghana,Axios Logistics,12.0,Delayed,31250.0,0.2668
+SHP-1035,2025-01-04,2025-02-09,2025-02-09,Truck,HIV Test Kits,2.1,2500,1412.29,Nigeria,Kuehne+Nagel,0.0,On-Time,5250.0,0.269
+SHP-1036,2025-01-08,2025-01-22,2025-01-25,Air,Condoms,0.05,25000,355.38,Uganda,DHL Global Forwarding,3.0,Delayed,1250.0,0.2843
+SHP-1037,2025-02-06,2025-03-14,2025-03-26,Ocean,Malarial Bednets,4.5,5000,6388.77,Nigeria,Global Diagnostics,12.0,Delayed,22500.0,0.2839
+SHP-1038,2025-01-26,2025-02-19,2025-02-24,Air,ACT Artemether,3.8,8000,10208.43,Kenya,Kuehne+Nagel,5.0,Delayed,30400.0,0.3358
+SHP-1039,2025-02-09,2025-03-19,2025-03-19,Ocean,Antiretroviral,12.5,25000,108354.86,Nigeria,Global Diagnostics,0.0,On-Time,312500.0,0.3467
+SHP-1040,2025-02-26,2025-03-08,2025-03-11,Truck,Malarial Bednets,4.71,12000,17902.65,South Africa,DHL Global Forwarding,3.0,Delayed,56520.0,0.3167
+SHP-1041,2025-02-21,2025-04-02,2025-03-31,Air,Condoms,0.05,8000,134.54,Nigeria,Global Diagnostics,-2.0,On-Time,400.0,0.3364
+SHP-1042,2025-01-08,2025-01-31,,Truck,Malarial Bednets,4.5,8000,17558.59,South Africa,Axios Logistics,,In-Transit,36000.0,0.4877
+SHP-1043,2025-02-13,2025-03-25,2025-03-30,Air,Condoms,0.05,12000,120.13,Kenya,Kuehne+Nagel,5.0,Delayed,600.0,0.2002
+SHP-1044,2025-02-23,2025-03-07,2025-03-05,Truck,Antiretroviral,12.5,8000,30422.38,South Africa,Axios Logistics,-2.0,On-Time,100000.0,0.3042
+SHP-1045,2025-02-17,2025-03-23,2025-04-10,Truck,Condoms,0.05,2500,38.78,Nigeria,DHL Global Forwarding,18.0,Delayed,125.0,0.3102
+SHP-1046,2025-01-03,2025-02-03,2025-02-04,Ocean,ACT Artemether,3.8,5000,3008.95,Kenya,Global Diagnostics,1.0,Delayed,19000.0,0.1584
+SHP-1047,2025-01-14,2025-02-24,2025-02-27,Ocean,Antiretroviral,12.5,8000,30602.32,Ghana,Axios Logistics,3.0,Delayed,100000.0,0.306
+SHP-1048,2025-03-01,2025-03-12,2025-03-13,Truck,HIV Test Kits,2.1,12000,7028.86,South Africa,Kuehne+Nagel,1.0,Delayed,25200.0,0.2789
+SHP-1049,2025-02-21,2025-04-03,2025-04-06,Air,Malarial Bednets,4.5,5000,6918.19,Uganda,SCMS Prime,3.0,Delayed,22500.0,0.3075
+SHP-1050,2025-02-24,2025-03-31,2025-04-03,Air,HIV Test Kits,2.53,12000,6677.13,Nigeria,SCMS Prime,3.0,Delayed,30360.0,0.2199
+SHP-1051,2025-02-12,2025-03-10,2025-03-28,Ocean,Malarial Bednets,4.5,8000,20922.01,South Africa,DHL Global Forwarding,18.0,Delayed,36000.0,0.5812
+SHP-1052,2025-01-26,2025-02-10,2025-02-22,Ocean,Antiretroviral,12.5,2500,10168.99,Nigeria,DHL Global Forwarding,12.0,Delayed,31250.0,0.3254
+SHP-1053,2025-01-17,2025-02-07,2025-02-07,Ocean,Condoms,0.05,12000,131.48,Uganda,DHL Global Forwarding,0.0,On-Time,600.0,0.2191
+SHP-1054,2025-02-02,2025-02-25,2025-03-15,Truck,Condoms,0.05,5000,90.43,Uganda,SCMS Prime,18.0,Delayed,250.0,0.3617
+SHP-1055,2025-02-03,2025-03-20,2025-03-23,Truck,Malarial Bednets,4.5,12000,8855.72,South Africa,DHL Global Forwarding,3.0,Delayed,54000.0,0.164
+SHP-1056,2025-01-21,2025-02-05,2025-02-05,Ocean,Malarial Bednets,4.5,25000,23833.9,South Africa,Kuehne+Nagel,0.0,On-Time,112500.0,0.2119
+SHP-1057,2025-02-14,2025-03-15,2025-03-16,Ocean,HIV Test Kits,2.1,12000,12836.24,Ethiopia,Axios Logistics,1.0,Delayed,25200.0,0.5094
+SHP-1058,2025-02-09,2025-03-19,2025-03-24,Ocean,ACT Artemether,3.8,25000,30090.78,South Africa,Axios Logistics,5.0,Delayed,95000.0,0.3167
+SHP-1059,2025-01-28,2025-03-14,2025-03-26,Air,ACT Artemether,3.8,12000,10872.5,Ghana,Kuehne+Nagel,12.0,Delayed,45600.0,0.2384
+SHP-1060,2025-02-20,2025-03-07,2025-03-08,Ocean,Antiretroviral,12.71,50000,316389.21,Kenya,Axios Logistics,1.0,Delayed,635500.0,0.4979
+SHP-1061,2025-02-13,2025-03-14,2025-03-17,Air,HIV Test Kits,2.1,5000,1626.29,Uganda,DHL Global Forwarding,3.0,Delayed,10500.0,0.1549
+SHP-1062,2025-02-24,2025-04-09,2025-04-09,Truck,ACT Artemether,3.8,12000,14921.57,Nigeria,Kuehne+Nagel,0.0,On-Time,45600.0,0.3272
+SHP-1063,2025-02-01,2025-03-05,2025-03-08,Air,HIV Test Kits,2.1,50000,54342.13,Uganda,Axios Logistics,3.0,Delayed,105000.0,0.5175
+SHP-1064,2025-01-12,2025-01-27,2025-01-26,Air,Antiretroviral,12.5,25000,20134.54,Uganda,Axios Logistics,-1.0,On-Time,312500.0,0.0644
+SHP-1065,2025-02-21,2025-03-27,2025-04-08,Truck,ACT Artemether,3.8,25000,29735.12,Uganda,DHL Global Forwarding,12.0,Delayed,95000.0,0.313
+SHP-1066,2025-01-29,2025-02-23,2025-02-22,Truck,ACT Artemether,3.8,8000,16435.45,South Africa,DHL Global Forwarding,-1.0,On-Time,30400.0,0.5406
+SHP-1067,2025-02-01,2025-03-13,2025-03-16,Ocean,Malarial Bednets,4.5,12000,8936.82,Nigeria,Global Diagnostics,3.0,Delayed,54000.0,0.1655
+SHP-1068,2025-01-22,2025-02-03,2025-02-03,Truck,HIV Test Kits,2.1,5000,2060.65,Nigeria,Axios Logistics,0.0,On-Time,10500.0,0.1963
+SHP-1069,2025-01-05,2025-02-07,2025-02-25,Air,Malarial Bednets,4.5,25000,49244.93,Nigeria,Kuehne+Nagel,18.0,Delayed,112500.0,0.4377
+SHP-1070,2025-01-25,2025-03-10,2025-03-08,Ocean,Condoms,0.3,2500,253.91,Uganda,Kuehne+Nagel,-2.0,On-Time,750.0,0.3385
+SHP-1071,2025-02-04,2025-03-19,2025-03-22,Ocean,ACT Artemether,3.8,5000,3887.15,Kenya,Kuehne+Nagel,3.0,Delayed,19000.0,0.2046
+SHP-1072,2025-01-22,2025-02-06,2025-02-24,Truck,HIV Test Kits,2.1,12000,15146.08,Ghana,SCMS Prime,18.0,Delayed,25200.0,0.601
+SHP-1073,2025-02-28,2025-04-01,2025-03-30,Ocean,Antiretroviral,12.5,50000,147326.6,Nigeria,SCMS Prime,-2.0,On-Time,625000.0,0.2357
+SHP-1074,2025-01-17,2025-02-18,2025-03-02,Ocean,HIV Test Kits,2.1,12000,5427.3,South Africa,Kuehne+Nagel,12.0,Delayed,25200.0,0.2154
+SHP-1075,2025-01-17,2025-02-08,2025-02-07,Ocean,Antiretroviral,12.5,50000,290119.29,Nigeria,SCMS Prime,-1.0,On-Time,625000.0,0.4642
+SHP-1076,2025-02-19,2025-03-06,2025-03-04,Air,Antiretroviral,12.5,5000,11867.01,Ghana,Axios Logistics,-2.0,On-Time,62500.0,0.1899
+SHP-1077,2025-01-16,2025-02-09,,Ocean,Antiretroviral,12.5,25000,106109.81,Ethiopia,Global Diagnostics,,In-Transit,312500.0,0.3396
+SHP-1078,2025-02-19,2025-03-22,2025-03-23,Truck,Condoms,0.05,25000,771.18,Kenya,Axios Logistics,1.0,Delayed,1250.0,0.6169
+SHP-1079,2025-01-20,2025-02-12,2025-02-10,Ocean,Malarial Bednets,4.5,25000,32115.31,Uganda,Axios Logistics,-2.0,On-Time,112500.0,0.2855
+SHP-1080,2025-01-05,2025-01-19,2025-01-22,Truck,Antiretroviral,12.88,8000,32978.84,Kenya,DHL Global Forwarding,3.0,Delayed,103040.0,0.3201
+SHP-1081,2025-02-20,2025-03-13,2025-03-25,Air,Condoms,0.05,12000,304.89,Ghana,Global Diagnostics,12.0,Delayed,600.0,0.5082
+SHP-1082,2025-01-01,2025-02-03,2025-02-02,Truck,Antiretroviral,12.5,12000,51323.63,Uganda,Axios Logistics,-1.0,On-Time,150000.0,0.3422
+SHP-1083,2025-01-28,2025-02-22,2025-02-27,Ocean,Condoms,0.05,25000,381.16,Uganda,DHL Global Forwarding,5.0,Delayed,1250.0,0.3049
+SHP-1084,2025-01-18,2025-01-30,2025-02-02,Air,Antiretroviral,12.5,8000,58738.72,Uganda,DHL Global Forwarding,3.0,Delayed,100000.0,0.5874
+SHP-1085,2025-02-09,2025-03-22,2025-04-09,Ocean,Malarial Bednets,4.5,2500,2799.69,Nigeria,Kuehne+Nagel,18.0,Delayed,11250.0,0.2489
+SHP-1086,2025-01-14,2025-02-14,2025-02-19,Truck,Malarial Bednets,4.5,8000,11738.3,South Africa,DHL Global Forwarding,5.0,Delayed,36000.0,0.3261
+SHP-1087,2025-01-01,2025-02-06,2025-02-09,Ocean,Antiretroviral,12.5,5000,33076.68,Ghana,Axios Logistics,3.0,Delayed,62500.0,0.5292
+SHP-1088,2025-02-14,2025-02-27,2025-02-26,Air,ACT Artemether,3.8,2500,1601.8,Uganda,Axios Logistics,-1.0,On-Time,9500.0,0.1686
+SHP-1089,2025-01-20,2025-03-02,2025-03-14,Ocean,ACT Artemether,3.8,25000,24337.52,Ethiopia,DHL Global Forwarding,12.0,Delayed,95000.0,0.2562
+SHP-1090,2025-01-22,2025-02-22,2025-02-21,Air,Malarial Bednets,4.72,5000,7397.09,South Africa,SCMS Prime,-1.0,On-Time,23600.0,0.3134
+SHP-1091,2025-02-17,2025-03-26,2025-03-27,Ocean,HIV Test Kits,2.1,5000,3126.07,Ethiopia,DHL Global Forwarding,1.0,Delayed,10500.0,0.2977
+SHP-1092,2025-02-18,2025-03-04,2025-03-09,Ocean,Antiretroviral,12.5,5000,13078.08,Nigeria,Global Diagnostics,5.0,Delayed,62500.0,0.2092
+SHP-1093,2025-01-01,2025-02-12,2025-02-13,Truck,Malarial Bednets,4.5,2500,6983.39,South Africa,Axios Logistics,1.0,Delayed,11250.0,0.6207
+SHP-1094,2025-02-10,2025-03-26,2025-03-25,Ocean,Antiretroviral,12.5,2500,8275.4,Uganda,Kuehne+Nagel,-1.0,On-Time,31250.0,0.2648
+SHP-1095,2025-01-22,2025-02-16,2025-02-14,Air,Malarial Bednets,4.5,12000,9332.14,Uganda,Kuehne+Nagel,-2.0,On-Time,54000.0,0.1728
+SHP-1096,2025-01-05,2025-01-19,2025-01-17,Ocean,HIV Test Kits,2.1,5000,5901.12,Kenya,Axios Logistics,-2.0,On-Time,10500.0,0.562
+SHP-1097,2025-01-08,2025-02-14,2025-03-04,Air,Condoms,0.05,25000,385.19,Ghana,Kuehne+Nagel,18.0,Delayed,1250.0,0.3082
+SHP-1098,2025-01-29,2025-03-04,2025-03-09,Truck,Condoms,0.05,12000,126.65,Kenya,DHL Global Forwarding,5.0,Delayed,600.0,0.2111
+SHP-1099,2025-02-17,2025-03-12,2025-03-15,Air,HIV Test Kits,2.1,8000,8530.27,Nigeria,Axios Logistics,3.0,Delayed,16800.0,0.5078
+SHP-1100,2025-02-05,2025-02-15,2025-02-16,Ocean,Antiretroviral,12.76,50000,171470.31,Kenya,Axios Logistics,1.0,Delayed,638000.0,0.2688
+SHP-1101,2025-01-19,2025-03-02,2025-03-07,Ocean,ACT Artemether,3.8,2500,2731.03,Ethiopia,DHL Global Forwarding,5.0,Delayed,9500.0,0.2875
+SHP-1102,2025-02-12,2025-03-29,2025-04-01,Truck,ACT Artemether,3.8,2500,4427.4,Nigeria,Global Diagnostics,3.0,Delayed,9500.0,0.466
+SHP-1103,2025-02-22,2025-03-18,2025-03-18,Truck,Antiretroviral,12.5,5000,19282.86,Ethiopia,DHL Global Forwarding,0.0,On-Time,62500.0,0.3085
+SHP-1104,2025-02-28,2025-03-12,2025-03-11,Truck,Antiretroviral,12.5,12000,43160.34,Uganda,Global Diagnostics,-1.0,On-Time,150000.0,0.2877
+SHP-1105,2025-02-02,2025-03-11,,Ocean,ACT Artemether,3.8,2500,4610.29,Ethiopia,Global Diagnostics,,In-Transit,9500.0,0.4853
+SHP-1106,2025-02-08,2025-03-08,2025-03-06,Truck,Antiretroviral,12.5,5000,21398.89,Ghana,SCMS Prime,-2.0,On-Time,62500.0,0.3424
+SHP-1107,2025-02-18,2025-03-31,2025-04-05,Air,Condoms,0.05,2500,37.83,Uganda,DHL Global Forwarding,5.0,Delayed,125.0,0.3026
+SHP-1108,2025-02-11,2025-02-24,2025-03-01,Ocean,HIV Test Kits,2.1,25000,22413.23,Kenya,Kuehne+Nagel,5.0,Delayed,52500.0,0.4269
+SHP-1109,2025-01-23,2025-02-25,2025-03-09,Air,Malarial Bednets,4.5,50000,38456.99,South Africa,Kuehne+Nagel,12.0,Delayed,225000.0,0.1709
+SHP-1110,2025-02-14,2025-03-21,2025-03-26,Air,ACT Artemether,4.23,25000,16638.64,South Africa,Global Diagnostics,5.0,Delayed,105750.0,0.1573
+SHP-1111,2025-01-21,2025-02-13,2025-03-03,Truck,Condoms,0.05,2500,63.34,Uganda,Kuehne+Nagel,18.0,Delayed,125.0,0.5067
+SHP-1112,2025-01-04,2025-01-15,2025-01-27,Air,Condoms,0.05,12000,165.05,Nigeria,Global Diagnostics,12.0,Delayed,600.0,0.2751
+SHP-1113,2025-02-05,2025-03-01,2025-03-06,Air,ACT Artemether,3.8,50000,46919.05,Ethiopia,DHL Global Forwarding,5.0,Delayed,190000.0,0.2469
+SHP-1114,2025-02-21,2025-03-20,2025-03-21,Ocean,Malarial Bednets,4.5,25000,30928.82,Kenya,Axios Logistics,1.0,Delayed,112500.0,0.2749
+SHP-1115,2025-02-23,2025-03-18,2025-03-17,Ocean,Antiretroviral,12.5,50000,197767.9,Ethiopia,Global Diagnostics,-1.0,On-Time,625000.0,0.3164
+SHP-1116,2025-02-02,2025-02-17,2025-02-22,Air,ACT Artemether,3.8,12000,15779.83,Uganda,DHL Global Forwarding,5.0,Delayed,45600.0,0.346
+SHP-1117,2025-01-10,2025-02-11,2025-02-14,Air,Condoms,0.05,25000,673.33,Kenya,Global Diagnostics,3.0,Delayed,1250.0,0.5387
+SHP-1118,2025-02-19,2025-04-05,2025-04-23,Air,Malarial Bednets,4.5,25000,22886.38,South Africa,Global Diagnostics,18.0,Delayed,112500.0,0.2034
+SHP-1119,2025-02-23,2025-04-02,2025-04-01,Ocean,HIV Test Kits,2.1,12000,6494.45,South Africa,DHL Global Forwarding,-1.0,On-Time,25200.0,0.2577
+SHP-1120,2025-02-18,2025-03-04,2025-03-22,Air,ACT Artemether,4.27,5000,13302.73,Ghana,Kuehne+Nagel,18.0,Delayed,21350.0,0.6231
